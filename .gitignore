@@ -1,0 +1,20 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 密钥和配置（绝对不能提交）
+.env
+.env.*
+!.env.example
+
+# 编辑器配置
+.idea/
+.vscode/
+
+# 日志和本地数据
+*.log
+mysql_data/
